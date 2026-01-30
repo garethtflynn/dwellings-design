@@ -1,0 +1,41 @@
+import React from "react";
+import Image from "next/image";
+
+function AboutMobile() {
+  return (
+    <div className="min-h-screen flex flex-col justify-center items-center border-t border-pebble">
+      <div className="h-[55vh] w-full flex flex-col justify-around">
+        <h1 className="text-5xl text-pebble">ABOUT</h1>
+        <div className="flex flex-col place-content-center text-pebble px-5">
+          <h3 className="text-3xl">Why</h3>
+          <p>
+            My design journey began in 1992, and what started as a passion has
+            grown into decades of hands-on experience. Design has always been
+            more than a career for me, it&apos;s how I see and shape spaces to
+            tell a story.
+          </p>
+          <h3 className="text-3xl pt-8">Design Philosophy</h3>
+          <p>
+            My style focuses on clean, cohesive interiors. Elevated through
+            thoughtful details and a neutral palette with a modern, refreshed
+            approach.
+          </p>
+        </div>
+      </div>
+      <div className="bg-pebble w-full h-[45vh] rounded mt-7 mb-2">
+        <div className="flex justify-center items-center h-full">
+          <Image
+            src="/headshot.jpg"
+            alt="head shot"
+            width={300}
+            height={100}
+            quality={100}
+            className="rounded"
+          />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default AboutMobile;
