@@ -21,7 +21,7 @@ export async function POST(request: Request) {
         <p><strong>Message:</strong></p>
         <p>${message}</p>
       `,
-      replyTo: email, // This allows you to reply directly to the person from your inbox
+      replyTo: email,
     });
 
     return NextResponse.json({ success: true, data });

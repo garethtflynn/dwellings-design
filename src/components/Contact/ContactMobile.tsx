@@ -61,41 +61,16 @@ function ContactMobile() {
   };
 
   return (
-    <div className="min-h-full w-full flex flex-col border-t border-pebble">
-      <p className="text-5xl pt-3 pr-3 text-pebble self-end">CONTACT</p>
-
-      <div className="flex flex-col grow justify-around text-cloud space-y-7 pt-3 px-1">
-        <div>
-          <h2 className="text-4xl text-cloud">Get In Touch</h2>
-        </div>
-        <div className="text-lg">
-          <p className="pl-">Grand Rapids, MI</p>
-          <p className="pl-">dwellingsdesignstaging@gmail.com</p>
-        </div>
-        <div className="text-xl ">
-          <h3 className="text-2xl">Follow Us</h3>
-          <a
-            href="https://www.instagram.com/dwellingsdesignstaging/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {/* <CiInstagram
-            size={55}
-            className="transition-transform duration-300 hover:scale-110"
-          /> */}
-            <p className="">Instagram</p>
-          </a>
-        </div>
-      </div>
-
-      <p className="text-cloud text-2xl px-1 py-10">
-        Interested in using my services? Dont hesitate to reach out or schedule
-        a call.
+    <div className="min-h-full w-full flex flex-col">
+      <p className="text-5xl pt-3 text-pebble self-end">CONTACT</p>
+      <p className="text-cloud text-2xl/tight font-light px-3 pt-8 pb-10">
+        Curious about a project or have questions about how we work? Get in
+        touch to schedule a call and discuss your vision.
       </p>
 
-      <div className="space-y-6 px-4">
+      <div className="space-y-4 px-4">
         <div>
-          <label htmlFor="name" className="block text-cloud text-2xl">
+          <label htmlFor="name" className="block text-cloud text-xl">
             Name
           </label>
           <input
@@ -110,7 +85,7 @@ function ContactMobile() {
         </div>
 
         <div>
-          <label htmlFor="email" className="block text-cloud text-2xl">
+          <label htmlFor="email" className="block text-cloud text-xl">
             Email
           </label>
           <input
@@ -125,8 +100,8 @@ function ContactMobile() {
         </div>
 
         <div>
-          <label htmlFor="phone" className="block text-cloud text-2xl">
-            Phone (optional)
+          <label htmlFor="phone" className="block text-cloud text-xl">
+            Phone
           </label>
           <input
             type="tel"
@@ -138,7 +113,7 @@ function ContactMobile() {
           />
         </div>
         <div>
-          <label htmlFor="Subject" className="block text-cloud text-2xl">
+          <label htmlFor="Subject" className="block text-cloud text-xl">
             Subject
           </label>
           <input
@@ -152,7 +127,7 @@ function ContactMobile() {
         </div>
 
         <div>
-          <label htmlFor="message" className="block text-cloud mb-2 text-2xl">
+          <label htmlFor="message" className="block text-cloud mb-2 text-xl">
             Message
           </label>
           <textarea
@@ -172,7 +147,7 @@ function ContactMobile() {
             onClick={handleSubmit}
             className="w-6/12 bg-pebble text-black font-semibold py-3 rounded-lg hover:opacity-75 transition-all"
           >
-            Send Message
+            Send
           </button>
         </div>
         {status && (
@@ -194,6 +169,23 @@ function ContactMobile() {
             </p>
           </div>
         )}
+      </div>
+      <div className="flex flex-col grow justify-around text-cloud space-y-3 px-1">
+        <div></div>
+        <div className="text-lg">
+          <p className="pl-">Grand Rapids, MI</p>
+          <p className="pl-">dwellingsdesignstaging@gmail.com</p>
+        </div>
+        <div className="text-xl">
+          <h3 className="text-xl">Follow on Instagram</h3>
+          <a
+            href="https://www.instagram.com/dwellingsdesignstaging/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <p className="">@dwellingsdesignstaging</p>
+          </a>
+        </div>
       </div>
     </div>
   );

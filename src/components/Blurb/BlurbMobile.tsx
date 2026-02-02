@@ -3,22 +3,22 @@ import Image from "next/image";
 
 function BlurbMobile() {
   return (
-    <div className="min-h-screen flex flex-col items-center bg-pebble ">
-      <div className="h-[45vh] flex justify-center items-center">
-        <p className="text-cloud text-5xl">
+    <div className="min-h-screen flex flex-col justify-between items-center bg-pebble pt-16 px-3">
+      <div className="h-[40vh] flex justify-center items-center">
+        <p className="text-cloud text-[50px]/14 font-semibold">
           Our staging is designed to stand out, helping listings capture
           attention and convert interest into offers.
         </p>
       </div>
-      <div className="bg-pebble w-full h-[45vh] rounded mt-7">
+      <div className="w-full h-[40vh] rounded-[15] pb-10">
         <div className="flex justify-center items-center h-full">
           <Image
-            src="/calm meadow1.jpg"
-            alt="head shot"
+            src="/28Calming Mdws.jpg"
+            alt="king st"
             width={450}
             height={100}
             quality={100}
-            className="rounded-md"
+            className="rounded-[30]"
           />
         </div>
       </div>
