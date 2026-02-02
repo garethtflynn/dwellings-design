@@ -1,35 +1,34 @@
 import React from "react";
 import Image from "next/image";
 
-import background from "../../../public/baker 1.jpg";
 
 function HomeDesktop() {
   return (
-    //
-    <div className="min-h-full flex flex-col border-b border-cloud">
-      <div className="pt-6">
-        <p className="text-9xl text-pebble tracking-tight leading-none text-shadow-sm text-shadow-cloud/30">
-          Dwellings Design <br /> Staging
+    <div className="min-h-screen flex flex-col">
+      <div className="pt-16">
+        <p className="text-7xl text-pebble font-semibold leading-none pl-5">
+          DWELLINGS DESIGN <br /> STAGING
         </p>
       </div>
-      <div className="flex justify-end pt-15">
+      <div className="flex justify-end pt-16">
         <Image
-          src={background}
+          src='/24Calming Mdws.jpg'
           alt="Background"
-          className="rounded"
+          className="rounded-[30]"
           // fill
           // style={{ objectFit: "contain" }}
           // quality={100}
           priority
-          width={1000}
-          height={1000}
+          width={750}
+          height={1500}
         />
       </div>
-      <div className="flex place-self-end pb-4">
-        <p className="text-xl text-pebble italic pl-1 tracking-tight pr-10 pt-10">
-          Preparing Your Home & Creating Relationships
+      {/* <div className="flex place-self-end pb-4">
+        <p className="text-lg text-pebble italic pl-1 tracking-tight pr-5 pt-4">
+          Preparing Your Home
         </p>
-      </div>
+      </div> */}
+      <div className="border-b border-cloud mx-6 mt-auto"></div>
     </div>
   );
 }

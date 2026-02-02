@@ -4,7 +4,8 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AiOutlineClose } from "react-icons/ai";
-import { HiOutlineMenuAlt4 } from "react-icons/hi";
+import { IoIosMenu } from "react-icons/io";
+
 
 function NavbarMobile() {
   const [isOpen, setIsOpen] = useState(false);
@@ -20,15 +21,23 @@ function NavbarMobile() {
     setIsOpen(!isOpen);
   };
 
-  const handleMenuItemClick = () => {
-    setIsOpen(false);
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, link: string) => {
+    e.preventDefault();
+    setIsOpen(false); 
+    const element = document.querySelector(link);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
   };
 
   return (
     <>
-      <div className="flex justify-between items-center h-16 w-full px-4 bg-transparent fixed top-0 left-0 right-0 z-110">
-        <Link href="#home">
-          <Image src="/whiteLogoNew.PNG" alt="logo" width={50} height={50} />
+      <div className="flex justify-between items-center h-16 w-full px-4 bg-slate relative z-120">
+        <Link 
+          href="#home"
+          onClick={(e) => handleNavClick(e, '#home')}
+        >
+          <Image src="/whiteLogoNew.PNG" alt="logo" width={40} height={50} />
         </Link>
         <div
           onClick={handleToggleMenu}
@@ -39,7 +48,7 @@ function NavbarMobile() {
               isOpen ? "opacity-0 rotate-90" : "opacity-100 rotate-0"
             }`}
           >
-            <HiOutlineMenuAlt4 size={30} className="text-cloud" />
+            <IoIosMenu size={30} className="text-cloud" />
           </div>
           <div
             className={`absolute inset-0 transition-all duration-300 ${
@@ -65,7 +74,7 @@ function NavbarMobile() {
                   <Link
                     href={item.link}
                     className="text-cloud text-2xl hover:text-opacity-70 transition-all"
-                    onClick={handleMenuItemClick}
+                    onClick={(e) => handleNavClick(e, item.link)}
                   >
                     {item.text}
                   </Link>

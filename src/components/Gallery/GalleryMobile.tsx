@@ -4,21 +4,32 @@ import Image from "next/image";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
 const galleryImages = [
-  "/baker 1.jpg",
-  "/baker 2.jpg",
-  "/baker3.jpg",
-  "/baker4.jpg",
-  "/baker5.jpg",
-  "/calm meadow1.jpg",
-  "/calm meadow2.jpg",
-  "/baker 1.jpg",
-  "/king2.jpg",
+  "/30Baker.jpg",
+  "/26Baker.jpg",
+  "/47Calming Mdws.jpg",
+  "/38Calming Mdws.jpg",
+  "/28Calming Mdws.jpg",
+  "/25House Ct.jpg",
+  "/24Calming Mdws.jpg",
+  "/36Calming Mdws.jpg",
+  "/45Chase Road.jpg",
+  "/32Calming Mdws.jpg",
+  "/30King St.jpg",
+  "/37Chase Road.jpg",
+  "/47Chase Road.jpg",
+  "/49House Ct.jpg",
+  "/26Calming Mdws.jpg",
+  "/20King St.jpg",
+  "/29Baker.jpg",
 ];
+
+// Only show first 3 images in the grid
+const displayedImages = galleryImages.slice(0, 3);
 
 function GalleryMobile() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
   const [imageLoaded, setImageLoaded] = useState<boolean[]>(
-    new Array(galleryImages.length).fill(false)
+    new Array(displayedImages.length).fill(false),
   );
 
   const openModal = (index: number) => {
@@ -32,7 +43,7 @@ function GalleryMobile() {
   const goToPrevious = () => {
     if (selectedImage !== null) {
       setSelectedImage(
-        selectedImage === 0 ? galleryImages.length - 1 : selectedImage - 1
+        selectedImage === 0 ? galleryImages.length - 1 : selectedImage - 1,
       );
     }
   };
@@ -40,7 +51,7 @@ function GalleryMobile() {
   const goToNext = () => {
     if (selectedImage !== null) {
       setSelectedImage(
-        selectedImage === galleryImages.length - 1 ? 0 : selectedImage + 1
+        selectedImage === galleryImages.length - 1 ? 0 : selectedImage + 1,
       );
     }
   };
@@ -70,7 +81,7 @@ function GalleryMobile() {
 
   const onTouchEnd = () => {
     if (!touchStart || !touchEnd) return;
-    
+
     const distance = touchStart - touchEnd;
     const isLeftSwipe = distance > minSwipeDistance;
     const isRightSwipe = distance < -minSwipeDistance;
@@ -85,9 +96,12 @@ function GalleryMobile() {
 
   return (
     <>
+      <div className="flex flex-col pt-12 pr-6">
+        <h1 className="text-5xl text-pebble">GALLERY</h1>
+      </div>
       {/* Gallery Grid */}
-      <div className="columns-2 gap-3 min-h-screen px-3 place-content-center border-y border-cloud">
-        {galleryImages.map((imageUrl, index) => (
+      <div className=" py-2 columns-1 gap-3 min-h-screen px-3 place-content-center ">
+        {displayedImages.map((imageUrl, index) => (
           <div
             key={index}
             className={`mb-3 break-inside-avoid cursor-pointer relative overflow-hidden rounded-lg transition-all duration-700 active:opacity-75 active:scale-95 ${

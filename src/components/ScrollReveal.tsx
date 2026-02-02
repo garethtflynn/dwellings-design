@@ -16,7 +16,7 @@ export default function ScrollReveal({
   duration = 1.25,
 }: ScrollRevealProps) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: false, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   const variants = {
     up: { y: 50, opacity: 0 },

@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <div className="min-h-screen bg-slate pt-16">
+      <div className="min-h-screen bg-slate">
         <section id="home">
           <ScrollReveal direction="fade">
             <HomeComponent />
