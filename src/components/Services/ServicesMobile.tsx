@@ -41,7 +41,7 @@ function ServicesMobile() {
       <div className="relative z-10">
         <ScrollReveal direction="fade">
           <div className="flex flex-col">
-            <h1 className="text-5xl self-end pb-6 text-pebble ">SERVICES</h1>
+            <h1 className="text-5xl self-end pb-6 text-pebble pr-3">SERVICES</h1>
           </div>
         </ScrollReveal>
 

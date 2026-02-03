@@ -96,7 +96,7 @@ function GalleryMobile() {
 
   return (
     <>
-      <div className="flex flex-col pt-12 pr-6">
+      <div className="flex flex-col pt-12 pl-3">
         <h1 className="text-5xl text-pebble">GALLERY</h1>
       </div>
       {/* Gallery Grid */}

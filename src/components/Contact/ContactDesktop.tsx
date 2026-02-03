@@ -105,8 +105,8 @@ function ContactDesktop() {
           <p className="text-6xl pt-6 pr-6 text-pebble self-end">CONTACT</p>
           <div className="px-2 flex justify-center flex-col h-full">
             <div className="w-full flex flex-col max-w-2xl">
-              {/* contact form  */}
-              <div className="space-y-14 pr-4">
+              {/* FORM  */}
+              <div className="space-y-7 pr-4">
                 <div>
                   <label htmlFor="name" className="block text-cloud text-2xl">
                     Name

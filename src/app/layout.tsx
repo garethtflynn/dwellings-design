@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Spectral } from "next/font/google";
+import { Spectral, Nanum_Myeongjo } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 
-const spectral = Spectral({
-  weight: ["200", "300", "400", "500", "600", "700", "800"],
+const nanum = Nanum_Myeongjo({
+  // weight: ["200", "300", "400", "500", "600", "700", "800"], //spectral weights
+  weight: ["400", "700", "800"],
   subsets: ["latin"],
   display: "swap",
 });
@@ -21,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${spectral.className} overscroll-none`}>
+      <body className={`${nanum.className} overscroll-none`}>
         <div className="overflow-x-hidden">
           {children}
           <Footer />

@@ -61,16 +61,16 @@ function ContactMobile() {
   };
 
   return (
-    <div className="min-h-full w-full flex flex-col">
-      <p className="text-5xl pt-3 text-pebble self-end">CONTACT</p>
-      <p className="text-cloud text-2xl/tight font-light px-3 pt-8 pb-10">
+    <div className="min-h-screen w-full flex flex-col">
+      <p className="text-5xl pt-8 text-pebble self-end pr-3">CONTACT</p>
+      <p className="text-cloud text-2xl/tight font-light px-3 pt-10 pb-10">
         Curious about a project or have questions about how we work? Get in
         touch to schedule a call and discuss your vision.
       </p>
 
       <div className="space-y-4 px-4">
         <div>
-          <label htmlFor="name" className="block text-cloud text-xl">
+          <label htmlFor="name" className="block text-cloud text-lg">
             Name
           </label>
           <input
@@ -85,7 +85,7 @@ function ContactMobile() {
         </div>
 
         <div>
-          <label htmlFor="email" className="block text-cloud text-xl">
+          <label htmlFor="email" className="block text-cloud text-lg">
             Email
           </label>
           <input
@@ -100,7 +100,7 @@ function ContactMobile() {
         </div>
 
         <div>
-          <label htmlFor="phone" className="block text-cloud text-xl">
+          <label htmlFor="phone" className="block text-cloud text-lg">
             Phone
           </label>
           <input
@@ -113,7 +113,7 @@ function ContactMobile() {
           />
         </div>
         <div>
-          <label htmlFor="Subject" className="block text-cloud text-xl">
+          <label htmlFor="Subject" className="block text-cloud text-lg">
             Subject
           </label>
           <input
@@ -127,7 +127,7 @@ function ContactMobile() {
         </div>
 
         <div>
-          <label htmlFor="message" className="block text-cloud mb-2 text-xl">
+          <label htmlFor="message" className="block text-cloud mb-2 text-lg">
             Message
           </label>
           <textarea

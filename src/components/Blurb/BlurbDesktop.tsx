@@ -5,7 +5,7 @@ function BlurbDesktop() {
   return (
     <div className="min-h-screen flex flex-col bg-pebble">
       <div className="h-fit w-11/12 pt-6 pl-6">
-        <p className="text-cloud text-[52px]/15 font-semibold px-3">
+        <p className="text-cloud text-[70px]/19 font-semibold px-3">
           Our staging is designed to stand out, helping listings capture
           attention and convert interest into offers.
         </p>

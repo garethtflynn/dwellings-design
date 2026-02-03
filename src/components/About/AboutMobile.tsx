@@ -5,7 +5,7 @@ function AboutMobile() {
   return (
     <div className="min-h-screen flex flex-col justify-center items-center">
       <div className="h-[55vh] w-full flex flex-col justify-around">
-        <h1 className="text-5xl text-pebble">ABOUT</h1>
+        <h1 className="text-5xl text-pebble pl-3">ABOUT</h1>
         <div className="flex flex-col place-content-center text-pebble px-3 space-y-4">
           <h3 className="text-3xl font-semibold">Why</h3>
           <p className="text-base/tight">
@@ -22,10 +22,10 @@ function AboutMobile() {
           </p>
         </div>
       </div>
-      <div className="bg-pebble w-full h-[45vh] rounded mt-7 mb-2">
+      <div className="bg-pebble w-full h-[45vh] rounded mt-7">
         <div className="flex justify-center items-center h-full">
           <Image
-            src="/headshot.jpg"
+            src="/headShot.jpg"
             alt="head shot"
             width={250}
             height={100}

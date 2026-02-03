@@ -9,7 +9,7 @@ function AboutDesktop() {
           <p className="text-6xl text-pebble pt-6 pl-6">ABOUT</p>
           <div className="flex justify-center items-center h-full">
             <Image
-              src="/headshot.jpg"
+              src="/headShot.jpg"
               alt="head shot"
               width={300}
               height={100}
