@@ -84,11 +84,11 @@ function GalleryDesktop() {
 
   return (
     <>
-      <div className="flex flex-col pt-6 pr-6">
+      <div className="flex flex-col py-6 pr-6">
         <h1 className="text-6xl text-pebble font-semibold self-end">GALLERY</h1>
       </div>
       {/* Gallery Grid - Only shows first 9 images */}
-      <div className="columns-2 lg:columns-3 gap-4 min-h-screen px-5 place-content-center">
+      <div className="columns-3 lg:columns-3 gap-4 min-h-full px-5 ">
         {displayedImages.map((imageUrl, index) => (
           <div
             key={index}

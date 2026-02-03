@@ -11,8 +11,8 @@ function NavbarMobile() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
-    { id: 1, text: "About", link: "#about" },
     { id: 2, text: "Services", link: "#services" },
+    { id: 1, text: "About", link: "#about" },
     { id: 3, text: "Contact", link: "#contact" },
     { id: 4, text: "Gallery", link: "#gallery" },
   ];

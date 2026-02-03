@@ -3,8 +3,8 @@ import Image from "next/image";
 
 function BlurbMobile() {
   return (
-    <div className="min-h-screen flex flex-col justify-between items-center bg-pebble pt-16 px-3">
-      <div className="h-[40vh] flex justify-center items-center">
+    <div className="min-h-screen flex flex-col justify-between items-center bg-pebble pt-8 px-3">
+      <div className="flex justify-center items-center">
         <p className="text-cloud text-[50px]/14 font-semibold">
           Our staging is designed to stand out, helping listings capture
           attention and convert interest into offers.
