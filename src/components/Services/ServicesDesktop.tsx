@@ -53,7 +53,7 @@ function ServicesDesktop() {
                 How <br />
                 It Works
               </h2>
-              <p className="text-iron w-full md:w-4/4 md:pl-7 text-lg/tight wrap-break-word px-4 font-semibold">
+              <p className="text-iron w-full md:w-4/4 md:pl-4 text-lg/tight wrap-break-word px-4 font-semibold">
                 We provide strategic home staging services that prepare
                 properties for the market. From space planning and furniture
                 selection to art, accessories, and final styling, we design each
@@ -146,7 +146,7 @@ function ServicesDesktop() {
                 The <br />
                 Details
               </h2>
-              <p className="text-iron w-full md:w-4/4 md:pl-7 text-lg/tight wrap-break-word font-semibold px-4">
+              <p className="text-iron w-full md:w-4/4 md:pl-4 text-lg/tight wrap-break-word font-semibold px-4">
                 Our goal is to create polished, cohesive spaces that photograph
                 beautifully, show effortlessly, and help homes sell faster and
                 for more.
@@ -162,7 +162,7 @@ function ServicesDesktop() {
               <h2 className="text-6xl font-semibold pt-2 md:pt-4 pl-2 pb-10 md:pl-4 text-cloud wrap-break-word">
                 Pricing
               </h2>
-              <p className="text-iron w-full md:w-4/4 md:pl-7 text-lg/tight wrap-break-word px-4 font-semibold">
+              <p className="text-iron w-full md:w-4/4 md:pl-4 text-lg/tight wrap-break-word px-4 font-semibold">
                 We only charge for staging once your home closes, giving sellers
                 and agents the full impact of a beautifully staged listing with
                 zero upfront cost.

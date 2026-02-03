@@ -220,7 +220,7 @@ function ContactDesktop() {
           </div>
         </div>
       </div>
-      <div className="border-b border-cloud mx-6 mt-auto pt-3"></div>
+      <div className="border-b border-cloud mx-6 mt-auto pt-16"></div>
     </div>
   );
 }
