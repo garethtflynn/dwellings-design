@@ -38,7 +38,7 @@ function AboutDesktop() {
           </div>
         </div>
       </div>
-      <div className="border-b border-cloud mx-6"></div>
+      {/* <div className="border-b border-cloud mx-6"></div> */}
     </div>
   );
 }

@@ -22,7 +22,7 @@ function AboutMobile() {
           </p>
         </div>
       </div>
-      <div className="bg-pebble w-full h-[45vh] rounded mt-7">
+      <div className="bg-pebble w-full h-[45vh] mt-7">
         <div className="flex justify-center items-center h-full">
           <Image
             src="/headShot.jpg"

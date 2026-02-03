@@ -10,7 +10,7 @@ function BlurbMobile() {
           attention and convert interest into offers.
         </p>
       </div>
-      <div className="w-full h-[40vh] rounded-[15] pb-10">
+      <div className="w-full h-[40vh] pb-6">
         <div className="flex justify-center items-center h-full">
           <Image
             src="/28Calming Mdws.jpg"

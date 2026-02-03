@@ -5,7 +5,7 @@ import Image from "next/image";
 function HomeDesktop() {
   return (
     <div className="min-h-screen flex flex-col">
-      <div className="pt-16">
+      <div className="pt-20">
         <p className="text-8xl text-pebble font-semibold leading-none pl-5">
           DWELLINGS DESIGN <br /> STAGING
         </p>
