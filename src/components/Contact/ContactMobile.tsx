@@ -108,7 +108,7 @@ function ContactMobile() {
             value={formData.email}
             onChange={handleChange}
             required
-            className="w-full px-4 py-1 border-b border-cloud focus:ring-2 focus:ring-cloud focus:border-transparent text-cloud"
+            className="w-full px-4 py-1 border-b border-cloud bg-transparent focus:ring-2 focus:ring-cloud focus:border-transparent text-cloud"
           />
         </div>
 

@@ -133,7 +133,7 @@ function ContactDesktop() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 text-cloud text-2xl py-1 border-b  border-pebble focus:ring-2 focus:ring-pebble focus:border-transparent focus:outline-pebble"
+                    className="w-full px-4 text-cloud text-2xl py-1 border-b bg-transparent border-pebble focus:ring-2 focus:ring-pebble focus:border-transparent focus:outline-pebble"
                   />
                 </div>
 
