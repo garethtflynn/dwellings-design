@@ -22,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${nanum.className} overscroll-none`}>
+      <body className={`${nanum.className} overscroll-none bg-slate`}>
         <div className="overflow-x-hidden">
           {children}
           <Footer />

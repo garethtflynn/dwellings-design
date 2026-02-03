@@ -28,6 +28,19 @@ function ContactMobile() {
     e.preventDefault();
     setStatus("Sending...");
 
+    if (!formData.email || !formData.email.trim()) {
+      setStatus("Please enter your email address.");
+      setTimeout(() => setStatus(""), 4000);
+      return;
+    }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(formData.email)) {
+      setStatus("Please enter a valid email address.");
+      setTimeout(() => setStatus(""), 4000);
+      return;
+    }
+
     try {
       const response = await fetch("/api/send-email", {
         method: "POST",
