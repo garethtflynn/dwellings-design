@@ -32,7 +32,7 @@ function NavbarDesktop() {
       >
         <Image src="/whiteLogoNew.PNG" alt="logo" width={65} height={100} />
       </Link>
-      <ul className="hidden md:flex">
+      <ul className="hidden lg:flex items-center flex-wrap justify-end">
         {navItems.map((item) => (
           <Link
             key={item.id}
@@ -43,6 +43,8 @@ function NavbarDesktop() {
             {item.text}
           </Link>
         ))}
+        <li><a href="https://portal.dwellingsdesignstaging.com/#apply" className="block p-3 font-semibold text-cloud text-xl">Work With Us</a></li>
+        <li><a href="https://portal.dwellingsdesignstaging.com/" className="block px-4 py-2 mx-2 border border-cloud rounded font-semibold text-cloud text-xl">Customer Login</a></li>
       </ul>
     </div>
   );

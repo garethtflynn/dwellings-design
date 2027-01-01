@@ -41,7 +41,7 @@ function NavbarMobile() {
         </Link>
         <div
           onClick={handleToggleMenu}
-          className="block md:hidden cursor-pointer relative w-7.5 h-7.5"
+          className="block lg:hidden cursor-pointer relative w-7.5 h-7.5"
         >
           <div
             className={`absolute inset-0 transition-all duration-300 ${
@@ -80,6 +80,8 @@ function NavbarMobile() {
                   </Link>
                 </li>
               ))}
+              <li><a href="https://portal.dwellingsdesignstaging.com/#apply" className="text-cloud text-2xl">Work With Us</a></li>
+              <li><a href="https://portal.dwellingsdesignstaging.com/" className="text-cloud text-2xl">Customer Login</a></li>
             </ul>
           </div>
         </div>
