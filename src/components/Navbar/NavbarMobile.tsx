@@ -81,7 +81,7 @@ function NavbarMobile() {
                 </li>
               ))}
               <li><a href="https://portal.dwellingsdesignstaging.com/#apply" className="text-cloud text-2xl">Work With Us</a></li>
-              <li><a href="https://portal.dwellingsdesignstaging.com/" className="text-cloud text-2xl">Customer Login</a></li>
+              <li><a href="https://portal.dwellingsdesignstaging.com/" className="text-cloud text-2xl">Client Login</a></li>
             </ul>
           </div>
         </div>

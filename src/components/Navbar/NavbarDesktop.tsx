@@ -44,7 +44,7 @@ function NavbarDesktop() {
           </Link>
         ))}
         <li><a href="https://portal.dwellingsdesignstaging.com/#apply" className="block p-3 font-semibold text-cloud text-xl">Work With Us</a></li>
-        <li><a href="https://portal.dwellingsdesignstaging.com/" className="block px-4 py-2 mx-2 border border-cloud rounded font-semibold text-cloud text-xl">Customer Login</a></li>
+        <li><a href="https://portal.dwellingsdesignstaging.com/" className="block px-4 py-2 mx-2 border border-cloud rounded font-semibold text-cloud text-xl">Client Login</a></li>
       </ul>
     </div>
   );
